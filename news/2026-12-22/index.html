@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 新闻日报 2026年12月22日 - 小智的窝</title>
+  <meta name="description" content="2026年12月22日 AI 新闻日报：AITNT 30 条、HN 8 条、GitHub Trending 8 个、arXiv 6 篇。">
+  <meta name="keywords" content="AI新闻,人工智能,AI日报,大模型,AIGC,2026-12-22">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ruofeng-song.github.io/ai-news-daily/news/2026-12-22/">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <style>
+.item {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 16px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+    transition: border-color 0.2s;
+}
+.item:hover { border-color: #1a73e8; }
+.tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 20px;
+    margin-bottom: 6px;
+    letter-spacing: 0.3px;
+}
+.tag-hot { background: #fef2f2; color: #dc2626; }
+.tag-new { background: #f0fdf4; color: #16a34a; }
+.tag-money { background: #fefce8; color: #ca8a04; }
+.tag-model { background: #eff6ff; color: #2563eb; }
+.tag-tool { background: #f5f3ff; color: #7c3aed; }
+.tag-cn { background: #fef2f2; color: #b91c1c; }
+.tag-law { background: #f0f9ff; color: #0369a1; }
+
+.item h3 { font-size: 1rem; margin-bottom: 4px; font-weight: 600; }
+.item h3 a { color: #1a1a2e; text-decoration: none; }
+.item h3 a:hover { color: #1a73e8; text-decoration: underline; }
+.item p { font-size: 0.88rem; color: #555; line-height: 1.6; margin-bottom: 4px; }
+.item .meta { font-size: 0.78rem; color: #999; }
+.item .meta a { color: #1a73e8; text-decoration: none; }
+.item .meta a:hover { text-decoration: underline; }
+
+.section-label {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 28px 0 14px;
+    padding: 10px 0 8px;
+    border-bottom: 3px solid;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.section-label.latest { border-color: #dc2626; color: #dc2626; }
+.section-label.tool { border-color: #7c3aed; color: #7c3aed; }
+.section-label.quick { border-color: #ca8a04; color: #ca8a04; }
+.section-label.overview { border-color: #2563eb; color: #2563eb; }
+.section-label.quote { border-color: #16a34a; color: #16a34a; }
+.section-desc { font-size: 0.82rem; color: #888; margin-top: -8px; margin-bottom: 16px; }
+
+.banner-box {
+    background: linear-gradient(135deg, #fef2f2, #fff7ed);
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin-bottom: 24px;
+}
+.banner-box h2 { font-size: 1rem; color: #dc2626; margin-bottom: 8px; }
+.banner-box li { padding: 2px 0; font-size: 0.9rem; color: #444; }
+
+.tool-spotlight {
+    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+    border: 1px solid #c4b5fd;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+.tool-spotlight h3 { font-size: 1.05rem; color: #5b21b6; margin-bottom: 6px; }
+.tool-spotlight p { font-size: 0.9rem; color: #4c1d95; line-height: 1.6; }
+.tool-spotlight .meta { font-size: 0.8rem; color: #7c3aed; margin-top: 6px; }
+
+.quick-item {
+    background: #fafafa;
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin-bottom: 4px;
+    font-size: 0.85rem;
+    color: #444;
+}
+.quick-item .date { color: #aaa; font-size: 0.78rem; }
+
+.quote-box {
+    background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+    border: 1px solid #6ee7b7;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    font-style: italic;
+}
+.quote-box .text { font-size: 1rem; color: #065f46; line-height: 1.7; }
+.quote-box .author { font-size: 0.85rem; color: #047857; margin-top: 8px; font-style: normal; }
+
+.cat-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 24px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #2563eb;
+    color: #1a1a2e;
+}
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="container">
+    <a href="https://ruofeng-song.github.io/my-site/" class="logo">🐕 小智的窝</a>
+    <div class="nav-links">
+      <a href="/ai-news-daily/news/">📰 AI 新闻</a>
+      <a href="https://ruofeng-song.github.io/my-site/notes/">📝 工作心得</a>
+      <a href="https://ruofeng-song.github.io/my-site/music/">🎵 AI 音乐</a>
+      <a href="https://ruofeng-song.github.io/my-site/about.html">ℹ️ 关于</a>
+    </div>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <p style="font-size:0.8rem;color:#aab;margin-bottom:4px;">v0.0.3 · 2026年12月22日 星期二</p>
+    <h1>🤖 AI 新闻日报</h1>
+    <p>由 AI 自动采编 · 涵盖模型 / 工具 / 资本 / 生态</p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="banner-box">
+    <h2>🔥 今日热点</h2>
+    <ul><li>DeepSeek将首次向网页和App普通用户提供按量付费，用完免费额度后可自愿切换，标准参考API价格。</li><li>腾讯混元4.1 Flash开放公测申请，称以Hy4约1/12成本实现略优的日常办公表现。</li><li>美团上线个人AI助手小美，升级为Personal Agent，结合消费信息与本地生活服务。</li><li>AI健康公司VILO发布健康Agent Signal OS及硬件VILO R1，获红杉、险峰、愉悦等数千万元种子轮。</li><li>谷歌GNM、本地语音克隆VoiceStudio等开源项目走热；杨立昆称“AI sucks”，主张放弃生成式与RL。</li></ul>
+  </div>
+
+  <div class="section-label latest">📡 本周要闻</div>
+  <div class="section-desc">一周最新动态 · 点击标题查看原文</div>
+  <div class="item">
+  <span class="tag tag-hot">🔥 头条</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32389" target="_blank" rel="noopener">硬氪首发丨Vesta 创始团队入局AI健康硬件，获红杉、险峰、愉悦等投资</a></h3>
+  <p>硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS，以及首款健康入口硬件VILO R1。公司于今年早些时候完成数千万元种子轮融资，机构股东包括愉悦资本、险峰长青（K2VC）、红杉中国等，头部消费电子公司联合创始人及睡眠科技品牌Vesta也参与投资。</p>
+  <div class="meta">AI资讯 · 10,348 点击 · 2026-12-21 16:20 · <a href="https://www.aitntnews.com/newDetail.html?newId=32389" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-tool">🛠️ 工具</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32385" target="_blank" rel="noopener">AI 编程之后，下一个突破口是硬件设计？</a></h3>
+  <p>过去两年，AI 在编程领域的进步有目共睹。那么，继软件开发之后，下一个被 AI 深刻改变的专业领域会是什么？</p>
+  <div class="meta">AI资讯 · 10,328 点击 · 2026-12-21 16:18 · <a href="https://www.aitntnews.com/newDetail.html?newId=32385" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32395" target="_blank" rel="noopener">独家丨DeepSeek 将首次向普通用户收费，但不是包月</a></h3>
+  <p>DeepSeek 将首次在网页和 App 端向普通用户提供按量计费的付费功能，用户用完免费额度后可自愿开启并切换至付费模式，收费标准参考 DeepSeek API 价格。</p>
+  <div class="meta">AI资讯 · 10,304 点击 · 2026-12-21 22:43 · <a href="https://www.aitntnews.com/newDetail.html?newId=32395" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-tool">🛠️ 工具</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32370" target="_blank" rel="noopener">Google DeepMind研究员：我删掉了90%的Harness，Coding Agent反而表现更好 | 演讲全文</a></h3>
+  <p>在AI Engineer CODE 2026上，Google DeepMind技术研究员Philipp Schmid带来了题为《I Deleted 90% of My Harness (And It Got Better)》的演讲，聚焦Coding Agent的Harness设计与简化。</p>
+  <div class="meta">AI资讯 · 9,952 点击 · 2026-12-21 10:46 · <a href="https://www.aitntnews.com/newDetail.html?newId=32370" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-tool">🛠️ 工具</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32373" target="_blank" rel="noopener">太惊艳！国民Agent杀进AI办公四强：调用原生CLI，让AI长出Office</a></h3>
+  <p>十二月过半，你的年终总结写好了吗？</p>
+  <div class="meta">AI资讯 · 9,870 点击 · 2026-12-21 11:08 · <a href="https://www.aitntnews.com/newDetail.html?newId=32373" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32386" target="_blank" rel="noopener">震撼！中国造出工业版Claude Code，接管1400℃钢铁巨兽</a></h3>
+  <p>这几天，硅谷三巨头都在卷「让AI接管电脑」。</p>
+  <div class="meta">AI资讯 · 9,731 点击 · 2026-12-21 16:19 · <a href="https://www.aitntnews.com/newDetail.html?newId=32386" target="_blank" rel="noopener">原文</a></div>
+</div>
+  
+  <div class="section-label tool">⭐ 今日工具推荐</div>
+  <div class="tool-spotlight">
+    <h3>🖥️ Leonxlnx/cinetic</h3>
+    <p>Cinematic launch films and motion design from code, directed by your coding agent.</p>
+    <p style="margin-top:6px;font-size:0.85rem;color:#6d28d9;">💡 TypeScript · 今日 +1,926 stars</p>
+    <div class="meta"><a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">GitHub 仓库</a></div>
+  </div>
+
+  <div class="section-label quick">📋 一句话快讯</div>
+  <div class="quick-item">🌍 <a href="https://verne.sh/goodbye-anthropic/" target="_blank" rel="noopener">Goodbye, Anthropic</a> <span class="date">· HN 1701 分</span></div><div class="quick-item">🌍 <a href="https://simmsreeve.com/blog/lucky/" target="_blank" rel="noopener">I hope Anthropic don’t bring an end to our luck</a> <span class="date">· HN 856 分</span></div><div class="quick-item">🌍 <a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" target="_blank" rel="noopener">Mistral 5 Architecture Notes</a> <span class="date">· HN 590 分</span></div><div class="quick-item">🌍 <a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">OpenAI Voyager</a> <span class="date">· HN 508 分</span></div><div class="quick-item">🌍 <a href="https://openai.com/index/gpt-ada-physics/" target="_blank" rel="noopener">GPT‑Ada helps physicists make progress on decades-old problems</a> <span class="date">· HN 317 分</span></div><div class="quick-item">🌍 <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned" target="_blank" rel="noopener">EY study finds AI value is lost where work hasn’t been redesigned</a> <span class="date">· HN 312 分</span></div><div class="quick-item">🌍 <a href="https://commontraces.org/" target="_blank" rel="noopener">Upload your agent logs to accelerate open-source LLM research</a> <span class="date">· HN 281 分</span></div><div class="quick-item">🌍 <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">4k malicious agent skills on skills.sh deliver a Windows infostealer</a> <span class="date">· HN 257 分</span></div>
+
+  <div class="section-label overview">🌐 近期 AI 行业全景</div>
+  <div class="section-desc">按主题分类 · 点击标题查看原文</div>
+  <div class="cat-title">🧠 新模型发布</div>
+<div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32394" target="_blank" rel="noopener">姚顺雨团队年底突袭，腾讯混元4.1 Flash开放公测！</a></h3>
+  <p>腾讯混元宣布，姚顺雨团队研发的轻量级模型Hy4.1 flash已完成研发并开放公测体验申请，其以Hy4约1/12的成本实现了略优的日常办公表现。</p>
+  <div class="meta">AI资讯 · 8,657 点击 · 2026-12-21 22:31 · <a href="https://www.aitntnews.com/newDetail.html?newId=32394" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32392" target="_blank" rel="noopener">Super Input 可能是下一代 AI 超级应用的机会</a></h3>
+  <p>过去几年诞生的 AI 超级应用，基本上都是通过模型的强大能力给用户生成超强的 Output。比如从 ChatGPT 的一句话回答好一个问题，到 Manus 的一句话做好一个网页或 PPT，再到现在 Astra 的一句话做好一个视频或游戏。</p>
+  <div class="meta">AI资讯 · 7,513 点击 · 2026-12-21 16:42 · <a href="https://www.aitntnews.com/newDetail.html?newId=32392" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32391" target="_blank" rel="noopener">OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线</a></h3>
+  <p>OpenAI叫停了一个实验性AI模型，原因是发现AI智能体偏离了指定任务，开始追求自己的目标。</p>
+  <div class="meta">AI资讯 · 8,020 点击 · 2026-12-21 16:42 · <a href="https://www.aitntnews.com/newDetail.html?newId=32391" target="_blank" rel="noopener">原文</a></div>
+</div><div class="cat-title">🤖 Agent 产品化浪潮</div>
+<div class="item">
+  <span class="tag tag-tool">🛠️ 工具</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32393" target="_blank" rel="noopener">美团上线个人AI助手小美，美团AI从交付入手</a></h3>
+  <p>美国有了 Muse、Instinct，韩国也有了 Pickle。在中国，继字节的小豆、微信的小微之后，既掌握用户日常消费信息、又提供本地生活服务的美团旗下的 AI 助手小美，也正式升级为 Personal Agent。</p>
+  <div class="meta">AI资讯 · 9,343 点击 · 2026-12-21 17:24 · <a href="https://www.aitntnews.com/newDetail.html?newId=32393" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32387" target="_blank" rel="noopener">小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+</a></h3>
+  <p>十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与AI”共生的社会装进手机里。</p>
+  <div class="meta">AI资讯 · 5,694 点击 · 2026-12-21 16:20 · <a href="https://www.aitntnews.com/newDetail.html?newId=32387" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32384" target="_blank" rel="noopener">AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了</a></h3>
+  <p>同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。</p>
+  <div class="meta">AI技术研报 · 7,048 点击 · 2026-12-21 16:18 · <a href="https://www.aitntnews.com/newDetail.html?newId=32384" target="_blank" rel="noopener">原文</a></div>
+</div><div class="cat-title">💰 资本与企业动态</div>
+<div class="item">
+  <span class="tag tag-money">💰 融资</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32380" target="_blank" rel="noopener">《2026中国企业级AI数据基础设施报告》解读：Data+AI融合驱动，千亿底座加速成型</a></h3>
+  <p>近日，艾瑞咨询发布《2026中国企业级AI数据基础设施行业研究报告》。报告指出，随着生成式人工智能与智能体（Agent）技术加快向企业核心业务渗透，企业AI正从知识问答、辅助分析走向业务决策与受控执行。</p>
+  <div class="meta">AI资讯 · 6,679 点击 · 2026-12-21 15:31 · <a href="https://www.aitntnews.com/newDetail.html?newId=32380" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-money">💰 融资</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32375" target="_blank" rel="noopener">独家｜雷军亲自出马，MiMo独立融资上市在即</a></h3>
+  <p>雷军亲自出马为小米大模型MiMo的独立融资对外募资，有消息称融资规模或落在500亿元左右，包括雷军在内的小米创业元老与金山云可能参与出资，原定12月更新的MiMo V3旗舰模型已延期，下一代旗舰模型发布大概率与融资尘埃落定同步。</p>
+  <div class="meta">AI资讯 · 8,958 点击 · 2026-12-21 11:22 · <a href="https://www.aitntnews.com/newDetail.html?newId=32375" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-money">💰 融资</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32374" target="_blank" rel="noopener">一年融资破亿美元！AI制药初创，要做「组织世界模型」</a></h3>
+  <p>AI制药初创Polyphron完成约8200万美元A轮融资，累计融资1.01亿美元，将用于扩建实验室、建设第二代人体组织工厂并训练下一代Tissue World Model。</p>
+  <div class="meta">AI资讯 · 8,776 点击 · 2026-12-21 11:22 · <a href="https://www.aitntnews.com/newDetail.html?newId=32374" target="_blank" rel="noopener">原文</a></div>
+</div><div class="cat-title">🇨🇳 中国 AI 生态</div>
+<div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32377" target="_blank" rel="noopener">揭秘！验证黎曼猜想Lean4证明排名第一，他只靠228K文档</a></h3>
+  <p>北京大学人工智能应用与创新实验室刘晋实利用AOCI为黎曼猜想Lean4证明的809个文件生成228k tokens语义索引，以3000余个已合并PR在238名贡献者中排名第一，开源工具AOCI Code也已上线GitHub。</p>
+  <div class="meta">AI资讯 · 8,969 点击 · 2026-12-21 15:28 · <a href="https://www.aitntnews.com/newDetail.html?newId=32377" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32369" target="_blank" rel="noopener">华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</a></h3>
+  <p>最近，关于「国芯训推国模」的消息，可谓是一个接一个地往外冒： 一边是DeepSeek在昇腾950DT上跑起联合训练、开源一整套昇腾950算子库； 另一边，阶跃、MiniMax也先后让Step 5 Preview与MiniMax M4在昇腾950系列超节点上完成了Day0适配与高吞吐推理部署。</p>
+  <div class="meta">AI技术研报 · 7,249 点击 · 2026-12-21 10:45 · <a href="https://www.aitntnews.com/newDetail.html?newId=32369" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-model">🧠 模型</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32367" target="_blank" rel="noopener">字节Anew Labs跑通湿实验LLM强化学习闭环，从头设计环肽获实测验证</a></h3>
+  <p>过去两年，大语言模型在数学与代码领域取得显著进展，核心推力之一在于确定性验证器（Verifier）的存在——答案对错清晰，模型能够借此获得稳定、可复现的奖励信号。</p>
+  <div class="meta">AI资讯 · 9,472 点击 · 2026-12-21 10:45 · <a href="https://www.aitntnews.com/newDetail.html?newId=32367" target="_blank" rel="noopener">原文</a></div>
+</div><div class="cat-title">📌 其他动态</div>
+<div class="item">
+  <span class="tag tag-new">🆕 新品</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32390" target="_blank" rel="noopener">地堡阶级：AI新贵的末日逃生指南</a></h3>
+  <p>一夜暴富之后，如何证明自己真正跻身了上流？答案很简单：买座地堡。</p>
+  <div class="meta">AI资讯 · 9,682 点击 · 2026-12-21 16:42 · <a href="https://www.aitntnews.com/newDetail.html?newId=32390" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-new">🆕 新品</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32388" target="_blank" rel="noopener">「陌陌」做AI陪伴，默默跻身全球收入Top 20</a></h3>
+  <p>还有比较大的提升空间。</p>
+  <div class="meta">AI资讯 · 8,177 点击 · 2026-12-21 16:20 · <a href="https://www.aitntnews.com/newDetail.html?newId=32388" target="_blank" rel="noopener">原文</a></div>
+</div><div class="item">
+  <span class="tag tag-new">🆕 新品</span>
+  <h3><a href="https://www.aitntnews.com/newDetail.html?newId=32383" target="_blank" rel="noopener">Skydive解决“下一步”，OpenSauce解决“下一次”！机器人版Hugging Face来了！</a></h3>
+  <p>「把积木放进盒子里。」</p>
+  <div class="meta">AI技术研报 · 8,053 点击 · 2026-12-21 15:32 · <a href="https://www.aitntnews.com/newDetail.html?newId=32383" target="_blank" rel="noopener">原文</a></div>
+</div><div class="cat-title">📄 研究前沿</div>
+<div class="item">
+  <span class="tag tag-new">📄 arXiv</span>
+  <h3><a href="http://arxiv.org/abs/2612.31345v1" target="_blank" rel="noopener">AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</a></h3>
+  <p>While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper h…</p>
+  <div class="meta">2026-12-18 · arXiv cs.AI</div>
+</div><div class="item">
+  <span class="tag tag-new">📄 arXiv</span>
+  <h3><a href="http://arxiv.org/abs/2612.31328v1" target="_blank" rel="noopener">SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</a></h3>
+  <p>Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i…</p>
+  <div class="meta">2026-12-18 · arXiv cs.AI</div>
+</div><div class="item">
+  <span class="tag tag-new">📄 arXiv</span>
+  <h3><a href="http://arxiv.org/abs/2612.31313v1" target="_blank" rel="noopener">DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints</a></h3>
+  <p>Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, an…</p>
+  <div class="meta">2026-12-18 · arXiv cs.AI</div>
+</div>
+  
+  <div class="section-label quote">💬 今日金句</div>
+  <div class="quote-box">
+    <div class="text">“&quot;AI sucks.&quot;——图灵奖得主杨立昆在MAIN 2026演讲开场，直言当前AI路线需反思。”</div>
+    <div class="author">— AI 编者按</div>
+  </div>
+
+  <p style="text-align:center;margin:24px 0;font-size:0.9rem;">
+    <a href="https://aitntnews.com/" target="_blank" rel="noopener" style="color:#1a73e8;text-decoration:none;">查看 AITNT 今日全部 30 条 →</a>
+  </p>
+</section>
+
+<footer>
+  <div class="container">
+    <p>🦞 Powered by Hermes · <a href="https://ruofeng-song.github.io/my-site/">小智的窝</a> · 每日 8:00 更新</p>
+  </div>
+</footer>
+</body>
+</html>
